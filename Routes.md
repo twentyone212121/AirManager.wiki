@@ -36,8 +36,8 @@ Now we add this flight to the user list of flights + decrease free seats count (
 \
 \
 ### pages: 
-/index, "index.leaf"\
-/search, "search.leaf"\
-/login, "sign_in.leaf"\
-/manager, "manager.leaf" \
-/user, "profile.leaf"
+GET /index, "index.leaf"\
+GET /search, "search.leaf"\
+GET /login, "sign_in.leaf"\
+GET /manager, "manager.leaf" \
+GET /user, "profile.leaf"
