@@ -33,12 +33,12 @@ By JS.
 POST
 params: user_info (...), flight_number (or ID?). \
 Now we add this flight to the user list of flights + decrease free seats count (it should be seen to a manager). 
-/
-/
-/
-pages: 
-/index
-/search -> /buy
-/login -> /user or /manager
-/manager -> ....
-/user ->>>>
+\
+\
+\
+pages: \
+/index \
+/search -> /buy \
+/login -> /user or /manager \
+/manager -> .... \
+/user ->>>> \
