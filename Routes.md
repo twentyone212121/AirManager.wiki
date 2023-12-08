@@ -41,4 +41,4 @@ pages: \
 /search -> /buy \
 /login -> /user or /manager \
 /manager -> .... \
-/user ->>>> \
+/user ->>>> .....
