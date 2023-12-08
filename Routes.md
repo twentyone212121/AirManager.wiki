@@ -39,5 +39,5 @@ Now we add this flight to the user list of flights + decrease free seats count (
 /index \
 /search -> /buy \
 /login -> /user or /manager \
-/manager -> .... \
-/user ->>>> .....
+/manager \
+/user
